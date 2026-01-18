@@ -1,0 +1,8 @@
+scikit-learn
+pandas
+numpy
+zenml[server]
+bentoml
+jupyter
+matplotlib
+seaborn
